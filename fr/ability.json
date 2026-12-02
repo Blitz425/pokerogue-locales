@@ -543,8 +543,7 @@
     "description": "Quand les PV du Pokémon sont au maximum, les dégâts qu’il subit sont réduits de moitié."
   },
   "toxicBoost": {
-    "name": "Rage Poison",
-    "description": "Augmente de 50% la puissance des capacités physiques quand le Pokémon est empoisonné."
+    "name": "Rage Poison"
   },
   "flareBoost": {
     "name": "Rage Brulure",

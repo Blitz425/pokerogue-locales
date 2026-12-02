@@ -543,8 +543,7 @@
     "description": "ＨＰが 満タンの ときに 受ける ダメージを 半減する。"
   },
   "toxicBoost": {
-    "name": "どくぼうそう",
-    "description": "どく状態に なったとき 物理技の 威力が ５０％ 上がる。"
+    "name": "どくぼうそう"
   },
   "flareBoost": {
     "name": "ねつぼうそう",

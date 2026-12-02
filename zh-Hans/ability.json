@@ -543,8 +543,7 @@
     "description": "ＨＰ全满时，受到的伤害会减半。"
   },
   "toxicBoost": {
-    "name": "中毒激升",
-    "description": "变为中毒状态时，物理招式的威力\n会提高５０%。"
+    "name": "中毒激升"
   },
   "flareBoost": {
     "name": "受热激升",

@@ -543,8 +543,7 @@
     "description": "Denna pokémon tar hälften så mycket skada när den har fullt med HP."
   },
   "toxicBoost": {
-    "name": "Giftdräpande",
-    "description": "Denna pokémons fysiska teknikers ökar i kraft med 50% när den är förgiftad."
+    "name": "Giftdräpande"
   },
   "flareBoost": {
     "name": "Eldfängd",
